@@ -1,0 +1,19 @@
+{
+  "name": "client",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@solana-program/system": "^0.12.0",
+    "@solana/compat": "^6.9.0",
+    "@solana/kit": "^6.9.0",
+    "@solana/web3.js": "^1.98.4",
+    "litesvm": "^1.1.0"
+  }
+}
