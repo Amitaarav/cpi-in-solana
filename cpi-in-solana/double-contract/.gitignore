@@ -1,0 +1,27 @@
+# Rust
+/target
+Cargo.lock
+
+# Node/Bun
+node_modules/
+bun.lockb
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# Solana wallets
+wallet.json
+id.json
+*-keypair.json
+
+# OS files
+.DS_Store
+Thumbs.db
